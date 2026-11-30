@@ -242,7 +242,7 @@ section:hover .section-header h2::after {
   padding: 8px 12px;
   border-radius: 20px;
   position: relative;
-  transition: color 0.3s ease, background 0.3s ease;
+  transition: background-color 0.3s ease;
   font-size: clamp(14px, 3.5vw, 15px);
   white-space: nowrap;
 }
