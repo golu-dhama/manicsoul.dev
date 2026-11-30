@@ -2,6 +2,14 @@
    DevFolio X – Master Stylesheet (FULLY RESPONSIVE)
    ===================================================== */
 
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('fonts/inter-latin-wght-normal.woff2') format('woff2');
+}
+
 /* ---------- RESET & VARIABLES ---------- */
 :root {
   --bg-primary: #0B0E14;
@@ -1428,7 +1436,7 @@ img.loaded { filter: blur(0); }
   color: var(--accent);
   background: rgba(108, 99, 255, 0.08);
 }
-.light-theme .nav-list a.active { color: var(--accent) !important; }
+.light-theme .nav-list a.active { color: #5143bf !important; }
 .light-theme .brand-link:hover .brand { text-shadow: 0 0 15px rgba(108,99,255,0.4); }
 .light-theme .brand-link::after {
   background: white;
