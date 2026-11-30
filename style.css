@@ -1247,7 +1247,7 @@ section:hover .section-header h2::after {
 .noise-layer {
   position: fixed;
   inset: 0;
-  background-image: url("https://www.transparenttextures.com/patterns/noise-pattern.png");
+  background-image: url("images/noise.png");
   opacity: 0.03;
   z-index: -1;
   pointer-events: none;

@@ -17,7 +17,14 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Azad Dhama, Frontend / Website Developer">
   <title>Azad Dhama | Frontend Developer Portfolio</title>
-  <link rel="stylesheet" href="style.min.css?v=6d628479a1ff">
+  <script>
+    (() => {
+      let theme;
+      try { theme = localStorage.getItem('devfolio-theme'); } catch {}
+      document.documentElement.classList.toggle('light-theme', theme ? theme === 'light' : matchMedia('(prefers-color-scheme: light)').matches);
+    })();
+  </script>
+  <link rel="stylesheet" href="style.min.css?v=e5ad3fd1140c">
   <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>">
   
@@ -94,7 +101,7 @@
     <article class="project-card featured-project" aria-labelledby="featured-project-title">
       <img class="featured-preview" src="pod-preview-960.webp"
         srcset="pod-preview-640.webp 640w, pod-preview-960.webp 960w, pod-preview-1440.webp 1440w"
-        sizes="(max-width: 768px) 90vw, (max-width: 1555px) 46vw, 720px" width="1440" height="900"
+        sizes="(max-width: 768px) calc(90vw - 50px), (max-width: 1555px) calc(50vw - 55px), 730px" width="1440" height="900"
         fetchpriority="high" decoding="async" alt="Pod landing page preview with a green podcast host image and request access form">
       <div class="featured-details">
         <p class="featured-label">Featured project</p>
@@ -469,6 +476,6 @@
 </p>
 
   </footer>
-<script defer src="logic.min.js?v=2371bdd9beb0"></script>
+<script defer src="logic.min.js?v=a353584fdb4c"></script>
 </body>
 </html>

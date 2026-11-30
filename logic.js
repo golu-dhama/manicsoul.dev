@@ -28,14 +28,14 @@
     }
 
     const setTheme = (isLight) => {
-      document.body.classList.toggle('light-theme', isLight);
+      document.documentElement.classList.toggle('light-theme', isLight);
       themeToggle.textContent = isLight ? 'Dark Mode' : 'Light Mode';
     };
     const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
     setTheme(savedTheme ? savedTheme === 'light' : prefersLight);
 
     themeToggle.addEventListener('click', () => {
-      const isLight = !document.body.classList.contains('light-theme');
+      const isLight = !document.documentElement.classList.contains('light-theme');
       setTheme(isLight);
       try {
         localStorage.setItem(storageKey, isLight ? 'light' : 'dark');
